@@ -1,7 +1,6 @@
 [Home](Home)
 
-
-## Body
+[Información](Contact)
 
 
 ### Footer
